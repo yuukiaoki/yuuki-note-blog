@@ -8,13 +8,14 @@
 
 | 置くもの | 場所 |
 |---|---|
-| 記事の原稿 | `articles/<slug>/article.md` |
-| 記事の見出し画像 | `articles/<slug>/header.png` |
-| 記事の本文中の図版 | `articles/<slug>/figures/` |
+| 記事の原稿 | `articles/<記事タイトル>.md`（1記事1ファイル。フォルダは切らない） |
+| 記事の見出し画像 | `images/headers/<記事タイトル>.png` |
+| 記事の本文中の図版 | `images/figures/` |
 | 見出し画像のデザイン元（Claude Design のキャンバス） | `design/<Board>.dc.html`、配置は `design/canvas.json` |
 | 記事に属さない画像（クリエイターページのヘッダー、軽い投稿用の画像） | `images/` |
 
-- slug は記事タイトルの要部を小文字のローマ字とハイフンで書く（例：`futatsu-no-kaiken`）。連載は番号と舞台を付ける（例：`haiboku-de-shi-2-bender`）。
+- ファイル名は記事タイトルをそのまま日本語で使う（例：`二つの会見：頑なな王と、読み合う大人たち.md`）。タイトルを変えたら、原稿と見出し画像のファイル名も同じコミットで変える。
+- 原稿から画像へのリンクは `../images/...` の相対パスで書く。
 - 記事を追加したり状態を変えたりしたら、ルートの README.md の一覧も同じコミットで更新する。
 - 史料・翻訳そのものはここに置かない。翻訳は karl-xii-works・karolinerna、文学作品の記録は karl-xii-literature、書誌の台帳は early-modern-military-biographies にある。記事からはそれらを引用・参照するだけにする。
 
@@ -33,7 +34,7 @@ status: 未公開 | 公開予定 | 公開済み
 note_url: 公開後の note の URL
 published: 公開日（YYYY-MM-DD）
 written: 書いた日
-header: header.png
+header: ../images/headers/<記事タイトル>.png
 design_board: design/<Board>.dc.html
 ---
 ```
@@ -45,7 +46,7 @@ design_board: design/<Board>.dc.html
 note のエディタで使えるものに合わせる。
 
 - 本文の見出しは `##`（大見出し）と `###`（小見出し）の2段だけ。`#` は記事タイトルで、note ではタイトル欄に入れる。`####` 以下は使わない。
-- **表は使えない。** 表にしたいものは「項目：内容」の箇条書きにするか、画像にして `figures/` に置く（例：粛々と南へ の露土戦争一覧）。
+- **表は使えない。** 表にしたいものは「項目：内容」の箇条書きにするか、画像にして `images/figures/` に置く（例：粛々と南へ の露土戦争一覧）。
 - 使ってよいもの：太字、引用、箇条書き、番号付きリスト、リンク、区切り線、画像。
 - 使わないもの：斜体（`*…*`）、入れ子のリスト、脚注、HTML。欧文の書名は斜体にせず、原題をそのまま書く。
 - 韻文の引用は、引用ブロックの中で1行ずつ改行する。
@@ -102,7 +103,7 @@ note のエディタで使えるものに合わせる。
 
 ## 5. 見出し画像
 
-- サイズは 1280×670 px（note の見出し画像の比率）。PNG で `header.png` に置く。
+- サイズは 1280×670 px（note の見出し画像の比率）。PNG で `images/headers/<記事タイトル>.png` に置く。
 - デザイン元は Claude Design のキャンバス（https://claude.ai/artifact/VitZStDWUBKbWunduuN9qe ）に1記事1ボードで作り、`design/` に写しを置く。
 - 2つの型を使い分ける。
   - **紺地（重い記事）**：背景 #1B2230、金 #D8B26E、見出しは Shippori Mincho B1、欧文の小見出しは Cormorant Garamond 斜体。左に欧文の一行・タイトル・副題・数字2つ、右に挿絵。
