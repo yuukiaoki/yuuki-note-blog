@@ -41,3 +41,4 @@ note「loxe phalanx」（https://note.com/loxephalanx ）に載せる記事の�
 | bunshin-gogeki.png | 分進合撃 |
 | bunshin-gogeki-tricorne.png | 分進合撃（フリードリヒの三角帽） |
 | mazu-tatakai.png | まず戦い、しかる後に見よ |
+| hosoku-seyo.png | 補足セヨ！（前の記事を補う記事の共通画像、灰地） |
