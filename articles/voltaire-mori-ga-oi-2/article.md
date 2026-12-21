@@ -6,7 +6,6 @@ published:
 written: 2026-12-20
 header: header.png
 design_board: design/Moori2.dc.html
-draft_doc: https://claude.ai/code/artifact/933a77ea-5671-4d00-b7aa-b942686158ad
 ---
 
 # ヴォルテールは盛りが多い（その2）：ピョートル大帝史は許せない

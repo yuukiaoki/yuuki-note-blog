@@ -6,7 +6,6 @@ published:
 written: 2026-12-15
 header: header.png
 design_board: design/Device.dc.html
-draft_doc: https://claude.ai/code/artifact/63785676-00d2-48d7-9271-41cc89132f08
 ---
 
 # 父の装置、子の戦争：カール11世が遺したもの

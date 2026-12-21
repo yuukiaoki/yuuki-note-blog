@@ -6,7 +6,6 @@ published:
 written: 2026-12-15
 header: header.png
 design_board: design/Kalabalik.dc.html
-draft_doc: https://claude.ai/code/artifact/ffda2a18-04d0-4ba9-9f5f-8c61e5a93bec
 ---
 
 # カラバリク――ベンデルの籠城

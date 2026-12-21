@@ -20,9 +20,9 @@
 
 ## 2. 原稿の流れ
 
-1. 下書きと推敲は Claude Docs で行う（各記事の `draft_doc` に URL がある）。
-2. 確定したら Markdown に書き出し、`article.md` に置く。このとき下の「3. note の書式」に合わせて直す。
-3. 公開後に直したら、Docs とこのリポジトリの両方に入れる。食い違ったら、公開した文面に近いほうを正とし、ユーザーに確認する。
+1. 下書きから推敲・確定まで、原稿はこのリポジトリの `article.md` で書く。Claude Docs など別の場所には置かない。
+2. 書くときから下の「3. note の書式」に合わせる。
+3. 公開後に直したら、note とこのリポジトリの両方に入れる。食い違ったら、公開した文面を正とし、ユーザーに確認する。
 
 ### article.md の頭
 
@@ -35,7 +35,6 @@ published: 公開日（YYYY-MM-DD）
 written: 書いた日
 header: header.png
 design_board: design/<Board>.dc.html
-draft_doc: Claude Docs の URL
 ---
 ```
 

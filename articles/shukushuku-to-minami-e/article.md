@@ -6,7 +6,6 @@ published:
 written: 2026-12-11
 header: header.png
 design_board: design/RussoTurkish.dc.html
-draft_doc: https://claude.ai/code/artifact/c399bb66-77d1-435f-bb03-18e77d40a4ae
 ---
 
 # 粛々と南へ：露土戦争の300年

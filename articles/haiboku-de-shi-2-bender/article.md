@@ -6,7 +6,6 @@ published:
 written: 2026-12-20
 header: header.png
 design_board: design/LitBender.dc.html
-draft_doc: https://claude.ai/code/artifact/099ebb5d-c84f-42da-8c2f-dafdad93ce77
 ---
 
 # 敗北で詩となった王（二）ベンデル――しゃべり始める王

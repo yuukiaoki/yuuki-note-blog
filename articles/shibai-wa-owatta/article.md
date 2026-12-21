@@ -6,7 +6,6 @@ published:
 written: 2026-12-20
 header: header.png
 design_board: design/Shibai.dc.html
-draft_doc: https://claude.ai/code/artifact/4206f14f-c235-4565-a71d-af82262b2c96
 ---
 
 # 芝居は終わった、夕食にしよう

@@ -6,7 +6,6 @@ published:
 written: 2026-12-20
 header: header.png
 design_board: design/LitPoltava.dc.html
-draft_doc: https://claude.ai/code/artifact/49ea3107-6eca-4548-8009-554c856f891f
 ---
 
 # 敗北で詩となった王（一）ポルタヴァ――眠る王

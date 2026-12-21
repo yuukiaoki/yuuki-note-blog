@@ -6,7 +6,6 @@ published:
 written: 2026-12-09
 header: header.png
 design_board: design/Main.dc.html
-draft_doc: https://claude.ai/code/artifact/cb238d8e-437c-4b99-8d49-c147f0de4034
 ---
 
 # 書簡と書簡集

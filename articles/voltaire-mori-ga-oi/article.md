@@ -6,7 +6,6 @@ published:
 written: 2026-12-20
 header: header.png
 design_board: design/Moori.dc.html
-draft_doc: https://claude.ai/code/artifact/3c6a1cb1-386e-4fbd-8ffa-1a2ef660664c
 ---
 
 # ヴォルテールは盛りが多い

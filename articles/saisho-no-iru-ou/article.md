@@ -6,7 +6,6 @@ published:
 written: 2026-12-09
 header: header.png
 design_board: design/Kings.dc.html
-draft_doc: https://claude.ai/code/artifact/dc6a5f36-3008-42d6-af4e-13e7b5849ae6
 ---
 
 # 宰相のいる王、いない王

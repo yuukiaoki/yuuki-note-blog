@@ -6,7 +6,6 @@ published:
 written: 2026-12-19
 header: header.png
 design_board: design/Hero.dc.html
-draft_doc: https://claude.ai/code/artifact/717f4d7c-f430-4828-9c7e-f14106edfd1f
 ---
 
 # 早世した英雄、生き延びた王

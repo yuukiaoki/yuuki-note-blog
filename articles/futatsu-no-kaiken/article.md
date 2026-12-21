@@ -6,7 +6,6 @@ published:
 written: 2026-12-11
 header: header.png
 design_board: design/Meetings.dc.html
-draft_doc: https://claude.ai/code/artifact/b915a97c-1775-490a-9025-10bd519025fc
 ---
 
 # 二つの会見：頑なな王と、読み合う大人たち

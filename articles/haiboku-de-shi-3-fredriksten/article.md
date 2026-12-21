@@ -6,7 +6,6 @@ published:
 written: 2026-12-20
 header: header.png
 design_board: design/LitFredriksten.dc.html
-draft_doc: https://claude.ai/code/artifact/e3232977-f4ce-4c67-b973-884237f0cb8f
 ---
 
 # 敗北で詩となった王（三）フレドリクステン――運ばれる王
