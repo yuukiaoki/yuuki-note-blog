@@ -8,20 +8,20 @@
 
 | 置くもの | 場所 |
 |---|---|
-| 記事の原稿 | `articles/<記事タイトル>.md`（1記事1ファイル。フォルダは切らない） |
-| 記事の見出し画像 | `images/headers/<記事タイトル>.png` |
+| 記事の原稿 | `articles/<No>_<記事タイトル>.md`（1記事1ファイル。フォルダは切らない） |
+| 記事の見出し画像 | `images/headers/<No>_<記事タイトル>.png` |
 | 記事の本文中の図版 | `images/figures/` |
 | 見出し画像のデザイン元（Claude Design のキャンバス） | `design/<Board>.dc.html`、配置は `design/canvas.json` |
 | 記事に属さない画像（クリエイターページのヘッダー、軽い投稿用の画像） | `images/` |
 
-- ファイル名は記事タイトルをそのまま日本語で使う（例：`二つの会見：頑なな王と、読み合う大人たち.md`）。タイトルを変えたら、原稿と見出し画像のファイル名も同じコミットで変える。
+- ファイル名は、記事を作った順の2桁の番号と、日本語の記事タイトルをそのまま使う（例：`04_二つの会見：頑なな王と、読み合う大人たち.md`）。番号は作った順に振り、公開順では変えない。タイトルを変えたら、原稿と見出し画像のファイル名も同じコミットで変える。
 - 原稿から画像へのリンクは `../images/...` の相対パスで書く。
 - 記事を追加したり状態を変えたりしたら、ルートの README.md の一覧も同じコミットで更新する。
 - 史料・翻訳そのものはここに置かない。翻訳は karl-xii-works・karolinerna、文学作品の記録は karl-xii-literature、書誌の台帳は early-modern-military-biographies にある。記事からはそれらを引用・参照するだけにする。
 
 ## 2. 原稿の流れ
 
-1. 下書きから推敲・確定まで、原稿はこのリポジトリの `articles/<記事タイトル>.md` で書く。Claude Docs など別の場所には置かない。
+1. 下書きから推敲・確定まで、原稿はこのリポジトリの `articles/<No>_<記事タイトル>.md` で書く。Claude Docs など別の場所には置かない。
 2. 書くときから下の「3. note の書式」に合わせる。
 3. 公開後に直したら、note とこのリポジトリの両方に入れる。食い違ったら、公開した文面を正とし、ユーザーに確認する。
 
@@ -30,11 +30,12 @@
 ```
 ---
 title: 記事タイトル
+no: 作った順の番号
 status: 未公開 | 公開予定 | 公開済み
 note_url: 公開後の note の URL
 published: 公開日（YYYY-MM-DD）
 written: 書いた日
-header: ../images/headers/<記事タイトル>.png
+header: ../images/headers/<No>_<記事タイトル>.png
 design_board: design/<Board>.dc.html
 ---
 ```
@@ -103,7 +104,7 @@ note のエディタで使えるものに合わせる。
 
 ## 5. 見出し画像
 
-- サイズは 1280×670 px（note の見出し画像の比率）。PNG で `images/headers/<記事タイトル>.png` に置く。
+- サイズは 1280×670 px（note の見出し画像の比率）。PNG で `images/headers/<No>_<記事タイトル>.png` に置く。
 - デザイン元は Claude Design のキャンバス（https://claude.ai/artifact/VitZStDWUBKbWunduuN9qe ）に1記事1ボードで作り、`design/` に写しを置く。
 - 2つの型を使い分ける。
   - **紺地（重い記事）**：背景 #1B2230、金 #D8B26E、見出しは Shippori Mincho B1、欧文の小見出しは Cormorant Garamond 斜体。左に欧文の一行・タイトル・副題・数字2つ、右に挿絵。
