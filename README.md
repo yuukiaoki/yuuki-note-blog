@@ -42,3 +42,7 @@ note「loxe phalanx」（https://note.com/loxephalanx ）に載せる記事の�
 | bunshin-gogeki-tricorne.png | 分進合撃（フリードリヒの三角帽） |
 | mazu-tatakai.png | まず戦い、しかる後に見よ |
 | hosoku-seyo.png | 補足セヨ！（前の記事を補う記事の共通画像、灰地） |
+
+## カロリーネルナ連載の見出し画像（images/karolinerna/）
+
+ヘイデンスタム『カロリーネルナ』の拙訳を note で連載するときの見出し画像。全34話分（第1集16話・第2集18話）と、連載共通の1枚（`00_カロリーネルナ連載共通.png`）。ファイル名は `<集>-<話>_<日本語タイトル>.png`。
