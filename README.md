@@ -2,7 +2,7 @@
 
 note「loxe phalanx」（https://note.com/loxephalanx ）に載せる記事の原稿と見出し画像。欧州近世史を、原典から。
 
-作業のルールは [CLAUDE.md](CLAUDE.md) を参照。
+作業のルールは [CLAUDE.md](CLAUDE.md)、進み具合と残りの作業は [HANDOFF.md](HANDOFF.md) を参照。
 
 ## 記事一覧
 

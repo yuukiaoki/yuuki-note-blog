@@ -4,6 +4,8 @@
 
 このリポジトリは、note（loxe phalanx　https://note.com/loxephalanx ）に載せる記事の原稿と画像の置き場である。
 
+作業の進み具合、残っていること、画像の書き出し方は [HANDOFF.md](HANDOFF.md) にまとめてある。作業を始める前に読み、作業の区切りで更新する。
+
 ## 1. どこに置くか
 
 | 置くもの | 場所 |
@@ -11,7 +13,8 @@
 | 記事の原稿 | `articles/<No>_<記事タイトル>.md`（1記事1ファイル。フォルダは切らない） |
 | 記事の見出し画像 | `images/headers/<No>_<記事タイトル>.png` |
 | 記事の本文中の図版 | `images/figures/` |
-| 見出し画像のデザイン元（Claude Design のキャンバス） | `design/<Board>.dc.html`、配置は `design/canvas.json` |
+| 見出し画像のデザイン元（Claude Design のキャンバス） | `design/<Board>.dc.html`、配置は `design/canvas.json`、背景写真などは `design/assets/` |
+| 画像の書き出しスクリプト | `tools/render_boards.py` |
 | 記事に属さない画像（クリエイターページのヘッダー、軽い投稿用の画像） | `images/` |
 
 - ファイル名は、記事を作った順の2桁の番号と、日本語の記事タイトルをそのまま使う（例：`04_二つの会見：頑なな王と、読み合う大人たち.md`）。番号は作った順に振り、公開順では変えない。タイトルを変えたら、原稿と見出し画像のファイル名も同じコミットで変える。
