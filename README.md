@@ -45,6 +45,7 @@ note「loxe phalanx」（https://note.com/loxephalanx ）に載せる記事の�
 | bunshin-gogeki-tricorne.png | 分進合撃（フリードリヒの三角帽） |
 | mazu-tatakai.png | まず戦い、しかる後に見よ |
 | hosoku-seyo.png | 補足セヨ！（前の記事を補う記事の共通画像、灰地） |
+| magazine-karl-xii.png | マガジン「スウェーデン国王カール12世」の画像（紺地、1280×670、デザイン元 design/Magazine.dc.html） |
 
 ## カロリーネルナ連載の見出し画像（images/karolinerna/）
 
