@@ -51,6 +51,7 @@ note「loxe phalanx」（https://note.com/loxephalanx ）に載せる記事の�
 | jozai-senjo-carolean-hat.png | 常在戦場（カロリーナの三角帽、不採用案） |
 | bunshin-gogeki.png | 分進合撃 |
 | bunshin-gogeki-tricorne.png | 分進合撃（フリードリヒの三角帽） |
+| shasen-jin.png | 斜線陣（デザイン元 design/Shasen.dc.html） |
 | mazu-tatakai.png | まず戦い、しかる後に見よ |
 | hosoku-seyo.png | 補足セヨ！（前の記事を補う記事の共通画像、灰地） |
 | magazine-karl-xii.png | マガジン「スウェーデン国王カール12世」の画像（紺地、1280×670、デザイン元 design/Magazine.dc.html） |
